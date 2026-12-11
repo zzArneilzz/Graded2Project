@@ -30,8 +30,11 @@ Node.js 20.19 or newer, or 22.12 or newer.
 Run these two commands in your project root:
 
 ```
+git clone https://github.com/zzArneilzz/Graded2Project
+cd Graded2Project
 npm install
 npm run dev
+
 ```
 
 ## Screenshots
